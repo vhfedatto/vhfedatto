@@ -68,16 +68,11 @@ Together, these two paths shape the way I approach problems: with technical curi
 </picture>
 
 <p align="center">
-  <a href="https://github.com/vhfedatto/pjt-Stepup"><img width="48%" src="assets/heritage/stepup.svg" alt="StepUp — Fitness and nutrition" /></a>
+  <a href="https://github.com/vhfedatto/new-stepup"><img width="48%" src="assets/heritage/stepup.svg" alt="StepUp — Fitness and nutrition" /></a>
   <img width="48%" src="assets/heritage/florasense.svg" alt="FloraSense — Smart irrigation" />
   <img width="48%" src="assets/heritage/venkern.svg" alt="Venkern" />
   <img width="48%" src="assets/heritage/keepmoney.svg" alt="KeepMoney" />
 </p>
-**StepUp** brings training and nutrition together in a single platform. Its academic MVP focuses on training workflows, with nutrition planned for future versions.
-
-**FloraSense** explores automated plant monitoring and irrigation through an ESP32-based IoT prototype, combining sensor data with practical automation logic.
-
-**Venkern** and **KeepMoney** are part of my personal project portfolio.
 <!-- Add verified repository links and detailed descriptions for FloraSense, Venkern and KeepMoney. -->
 
 <picture>
