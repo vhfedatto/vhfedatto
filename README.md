@@ -47,13 +47,13 @@ Brazilian **Computer Science (UNIESP)** and **Law (FICV)** student, combining so
 
 <h2><img src="assets/heritage/languages.svg" width="100%" alt="Languages I speak" /></h2>
 
-<table align="center">
-<tr>
-<td align="center"><img src="assets/heritage/flag-br.svg" width="60" alt="Brazil" /><br/><b>Portuguese</b></td>
-<td align="center"><img src="assets/heritage/flag-us.svg" width="60" alt="United States" /><br/><b>English</b></td>
-<td align="center"><img src="assets/heritage/flag-es.svg" width="60" alt="Spain" /><br/><b>Spanish</b></td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/heritage/flag-br.svg" width="60" alt="Portuguese" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/heritage/flag-us.svg" width="60" alt="English" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/heritage/flag-es.svg" width="60" alt="Spanish" />
+</p>
 
 <h2><img src="assets/heritage/toolkit.svg" width="100%" alt="Technical toolkit" /></h2>
 
