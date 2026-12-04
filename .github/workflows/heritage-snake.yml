@@ -1,0 +1,31 @@
+name: Bordeaux Heritage Snake
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/heritage-snake.yml']
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate contribution snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/heritage-snake-light.svg?palette=github-light&color_snake=%234F061C&color_dots=%23E8DCCB,%23D6BA73,%23C87588,%23841F36,%234F061C
+            dist/heritage-snake-dark.svg?palette=github-dark&color_snake=%23D6BA73&color_dots=%2330232D,%235C1830,%23841F36,%23B95772,%23E8DCCB
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish SVGs
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
