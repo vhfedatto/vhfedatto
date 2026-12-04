@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="165" viewBox="0 0 330 165"><rect x="1" y="1" width="328" height="163" rx="6" fill="#4F061C" stroke="#D6BA73"/><text x="165" y="58" text-anchor="middle" fill="#D6BA73" font-family="Arial" font-size="19">GitHub Stats</text><text x="165" y="92" text-anchor="middle" fill="#FAF7F2" font-family="Arial" font-size="12">Awaiting first workflow run</text></svg>
+
+    <svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="#4F061C" xmlns="http://www.w3.org/2000/svg">
+    <style>
+    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #D6BA73 }
+    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FAF7F2 }
+    .gray { fill: #858585 }
+    </style>
+    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="#4F061C" stroke="#841F36"/>
+    <text x="25" y="45" class="text">Something went wrong! file an issue at https://tiny.one/readme-stats</text>
+    <text data-testid="message" x="25" y="55" class="text small">
+      <tspan x="25" dy="18">Resource not accessible by integration</tspan>
+      <tspan x="25" dy="18" class="gray">OK</tspan>
+    </text>
+    </svg>
+  
