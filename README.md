@@ -7,21 +7,48 @@
   <a href="https://github.com/vhfedatto?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-4F061C?style=for-the-badge&amp;logo=github&amp;logoColor=D6BA73" /></a>
 </p>
 
-<h2><img src="assets/heritage/about.svg" width="100%" alt="About me" /></h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/about-dark.svg" />
+  <img src="assets/heritage/about-light.svg" width="100%" alt="About me" />
+</picture>
 
-Brazilian **Computer Science (UNIESP)** and **Law (FICV)** student, combining software development, design and legal thinking.
+I am a Brazilian undergraduate student pursuing **Computer Science and Law**, with a particular interest in the relationship between technology, design and legal thinking. I enjoy building digital products that combine practical functionality with thoughtful visual identities.
 
-| Education | Focus |
-| :--- | :--- |
-| Computer Science · UNIESP | Software engineering, AI & cybersecurity |
-| Law · FICV | Legal research & parliamentary debate |
-| Product development | UX/UI, documentation & quality assurance |
+My approach to software development goes beyond writing code: I care about the user experience, clear documentation, testing and the decisions that make a product reliable and useful. Alongside technology, my legal studies encourage me to examine problems from different perspectives and communicate ideas with precision.
 
-<h2><img src="assets/heritage/analytics.svg" width="100%" alt="GitHub analytics" /></h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/education-dark.svg" />
+  <img src="assets/heritage/education-light.svg" width="100%" alt="Academic background" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/computer-dark.svg" />
+  <img src="assets/heritage/computer-light.svg" width="48%" alt="Computer Science — UNIESP" />
+</picture>
+
+**Computer Science · UNIESP**
+
+My studies explore software engineering, programming, databases, distributed systems and cybersecurity. Through academic and personal projects, I put these concepts into practice, from interface design and implementation to integration, quality assurance and documentation.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/law-dark.svg" />
+  <img src="assets/heritage/law-light.svg" width="48%" alt="Law — FICV" />
+</picture>
+
+**Law · FICV**
+
+My legal education develops my analytical reasoning, research and argumentation skills. I am particularly interested in legal research, parliamentary debates and the relationship between law and technological innovation.
+
+Together, these two paths shape the way I approach problems: with technical curiosity, critical thinking and attention to the people affected by the solutions I build.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/analytics-dark.svg" />
+  <img src="assets/heritage/analytics-light.svg" width="100%" alt="GitHub analytics" />
+</picture>
 
 <p align="center">
-  <img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=vhfedatto&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=4F061C&amp;title_color=D6BA73&amp;icon_color=D6BA73&amp;text_color=FAF7F2&amp;border_color=841F36&amp;ring_color=D6BA73" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vhfedatto&amp;layout=compact&amp;langs_count=6&amp;hide=css&amp;bg_color=4F061C&amp;title_color=D6BA73&amp;text_color=FAF7F2&amp;border_color=841F36" />
+  <img height="165" alt="GitHub statistics" src="assets/heritage/generated/stats.svg" />
+  <img height="165" alt="Top languages" src="assets/heritage/generated/top-langs.svg" />
 </p>
 <p align="center">
   <img width="500" alt="GitHub streak" src="https://streak-stats.demolab.com?user=vhfedatto&amp;mode=daily&amp;background=4F061C&amp;border=841F36&amp;ring=D6BA73&amp;fire=D6BA73&amp;currStreakLabel=D6BA73&amp;currStreakNum=FAF7F2&amp;sideNums=FAF7F2&amp;sideLabels=E8DCCB&amp;dates=E8DCCB&amp;stroke=841F36" />
@@ -35,7 +62,10 @@ Brazilian **Computer Science (UNIESP)** and **Law (FICV)** student, combining so
   </picture>
 </p>
 
-<h2><img src="assets/heritage/projects.svg" width="100%" alt="Selected projects" /></h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/projects-dark.svg" />
+  <img src="assets/heritage/projects-light.svg" width="100%" alt="Selected projects" />
+</picture>
 
 <p align="center">
   <a href="https://github.com/vhfedatto/pjt-Stepup"><img width="48%" src="assets/heritage/stepup.svg" alt="StepUp — Fitness and nutrition" /></a>
@@ -43,19 +73,29 @@ Brazilian **Computer Science (UNIESP)** and **Law (FICV)** student, combining so
   <img width="48%" src="assets/heritage/venkern.svg" alt="Venkern" />
   <img width="48%" src="assets/heritage/keepmoney.svg" alt="KeepMoney" />
 </p>
-<!-- Add verified repository links and descriptions for FloraSense, Venkern and KeepMoney. -->
+**StepUp** brings training and nutrition together in a single platform. Its academic MVP focuses on training workflows, with nutrition planned for future versions.
 
-<h2><img src="assets/heritage/languages.svg" width="100%" alt="Languages I speak" /></h2>
+**FloraSense** explores automated plant monitoring and irrigation through an ESP32-based IoT prototype, combining sensor data with practical automation logic.
+
+**Venkern** and **KeepMoney** are part of my personal project portfolio.
+<!-- Add verified repository links and detailed descriptions for FloraSense, Venkern and KeepMoney. -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/languages-dark.svg" />
+  <img src="assets/heritage/languages-light.svg" width="100%" alt="Languages I speak" />
+</picture>
 
 <p align="center">
-  <img src="./assets/heritage/flag-br.svg" width="60" alt="Portuguese" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="./assets/heritage/flag-us.svg" width="60" alt="English" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="./assets/heritage/flag-es.svg" width="60" alt="Spanish" />
+  <img src="assets/heritage/flag-br.svg" width="60" alt="Portuguese" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/heritage/flag-us.svg" width="60" alt="English" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/heritage/flag-es.svg" width="60" alt="Spanish" />
 </p>
+<p align="center"><b>Portuguese · English · Spanish</b></p>
 
-<h2><img src="assets/heritage/toolkit.svg" width="100%" alt="Technical toolkit" /></h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/toolkit-dark.svg" />
+  <img src="assets/heritage/toolkit-light.svg" width="100%" alt="Technical toolkit" />
+</picture>
 
 **Frontend**
 
@@ -92,9 +132,12 @@ Brazilian **Computer Science (UNIESP)** and **Law (FICV)** student, combining so
   <img alt="Mermaid" src="https://img.shields.io/badge/Mermaid-4F061C?style=flat-square&amp;logo=mermaid&amp;logoColor=D6BA73" />
 </p>
 
-<h2><img src="assets/heritage/beyond.svg" width="100%" alt="Beyond the code" /></h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/beyond-dark.svg" />
+  <img src="assets/heritage/beyond-light.svg" width="100%" alt="Beyond the code" />
+</picture>
 
-Legal research · Parliamentary debate · Creative writing · Pixel art · RPG Maker game development.
+Outside software development, I enjoy legal research, parliamentary debate, creative writing, pixel art and game development with RPG Maker. These interests give me different ways to explore ideas, tell stories and develop creative solutions.
 
 I strive to bring faith, logic and creativity together in my work.
 
