@@ -90,7 +90,6 @@ Together, these two paths shape the way I approach problems: with technical curi
   <img src="assets/heritage/flag-us.svg" width="60" alt="English" />&nbsp;&nbsp;&nbsp;
   <img src="assets/heritage/flag-es.svg" width="60" alt="Spanish" />
 </p>
-<p align="center"><b>Portuguese · English · Spanish</b></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/toolkit-dark.svg" />
