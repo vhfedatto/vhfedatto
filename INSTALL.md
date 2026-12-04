@@ -1,9 +1,8 @@
-# Instalação — Bordeaux Heritage V2
+# Instalação — Bordeaux Heritage V3
 
-1. Faça backup do README atual.
-2. Copie README.md, assets/heritage e .github/workflows/heritage-snake.yml para a raiz do repositório vhfedatto/vhfedatto. Não apague os outros assets.
-3. Confira se existe outro workflow publicando na branch output. Desative ou adapte o antigo para evitar que ele sobrescreva os SVGs novos.
-4. Faça commit na main. Em Actions, execute Bordeaux Heritage Snake manualmente se necessário. Verifique se a branch output contém os dois SVGs. Caso haja erro de permissão, confira Settings > Actions > General e as políticas do repositório.
-5. Revise links e descrições de Venkern, KeepMoney e FloraSense. Não foram confirmados.
+1. Faça backup. Copie README.md, assets/heritage e os dois workflows de .github/workflows para o repositório vhfedatto/vhfedatto, preservando arquivos não relacionados.
+2. Faça commit e push. Em Actions, execute manualmente Bordeaux Heritage Stats e Bordeaux Heritage Snake. Confira permissões de escrita e políticas de proteção da branch se houver falha.
+3. Stats e Top Languages começam com placeholders honestos, substituídos pelos SVGs reais após a execução bem-sucedida. O workflow usa GITHUB_TOKEN e não garante dados privados. Streak e badges continuam externos.
+4. Evite workflows concorrentes que sobrescrevam a branch output do snake. Revise links e descrições de FloraSense, Venkern e KeepMoney.
 
-Os cards de estatísticas e badges dependem de serviços públicos externos; disponibilidade e dados privados não são garantidos. As fontes dos SVGs têm fallback. Os símbolos locais seguem a estética outline Tabler, mas não são uma distribuição oficial da biblioteca. Bandeiras são representações simplificadas; para usar as originais, substitua por assets/idiomas/br.svg, us.svg e es.svg do repositório.
+Cabeçalhos e cards acadêmicos têm variantes claras/escuras e fundo transparente. Ícones locais são desenhos outline no estilo Tabler, não cópias oficiais verificadas. Fontes SVG possuem fallback. As bandeiras simplificadas foram preservadas da V2. Workflows não executados neste ambiente.
