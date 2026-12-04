@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Victor Hugo Fedatto</title><desc id="desc">Computer Science and Law. Technology, design and legal thinking.</desc>
+<defs><pattern id="lines" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V24" stroke="#D6BA73" stroke-width="1" opacity=".12"/></pattern></defs>
+<rect width="1000" height="280" rx="12" fill="#4F061C"/>
+<path d="M0 0H240L0 240ZM1000 280H760L1000 40Z" fill="url(#lines)"/>
+<rect x="14" y="14" width="972" height="252" rx="4" fill="none" stroke="#D6BA73" stroke-opacity=".55"/>
+<g fill="none" stroke="#D6BA73" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(477 35)"><path d="M0 0H12M3 0L17 32 31 0M25 0H37M21 5H44V13M21 5V33M21 18H36M36 14V22M16 33H27"/></g>
+<text x="500" y="95" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" letter-spacing="4" fill="#D6BA73">PERSONAL PORTFOLIO</text>
+<text x="500" y="153" text-anchor="middle" font-family="Crimson Pro, Georgia, serif" font-size="54" fill="#FAF7F2">Victor Hugo Fedatto</text>
+<text x="500" y="185" text-anchor="middle" font-family="Poppins, sans-serif" font-size="15" letter-spacing="3" fill="#E8DCCB">COMPUTER SCIENCE &amp; LAW</text>
+<path d="M474 206H526" stroke="#D6BA73"/>
+<text x="500" y="236" text-anchor="middle" font-family="Crimson Pro, Georgia, serif" font-size="20" font-style="italic" fill="#FAF7F2">Classical roots. Contemporary vision.</text>
+</svg>
