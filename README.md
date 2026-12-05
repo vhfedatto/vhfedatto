@@ -7,6 +7,7 @@
   <a href="https://github.com/vhfedatto?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-4F061C?style=for-the-badge&amp;logo=github&amp;logoColor=D6BA73" /></a>
 </p>
 
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/about-dark.svg" />
   <img src="assets/heritage/about-light.svg" width="100%" alt="About me" />
