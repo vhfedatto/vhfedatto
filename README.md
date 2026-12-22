@@ -13,7 +13,7 @@
   <img src="assets/heritage/about-light.svg" width="100%" alt="About me" />
 </picture>
 
-I am a Brazilian undergraduate student pursuing **Computer Science and Law**, with a particular interest in the relationship between technology, design and legal thinking. I enjoy building digital products that combine practical functionality with thoughtful visual identities.
+I am Victor Hugo Fedatto Vasconcelos, a Brazilian undergraduate student pursuing **Computer Science and Law**, with a particular interest in the relationship between technology, design and legal thinking. I enjoy building digital products that combine practical functionality with thoughtful visual identities.
 
 My approach to software development goes beyond writing code: I care about the user experience, clear documentation, testing and the decisions that make a product reliable and useful. Alongside technology, my legal studies encourage me to examine problems from different perspectives and communicate ideas with precision.
 
